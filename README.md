@@ -5,8 +5,8 @@ distorts the accuracy of **ancestral state estimation (ASE)** for a binary trait
 
 ## Why this matters
 
-When biologists want to know what an extinct ancestor was probably like — did
-it have fur or scales, was it a burrower or a swimmer — they usually infer it
+When biologists want to know what an extinct ancestor was probably like, did
+it have fur or scales, was it a burrower or a swimmer. They usually infer it
 statistically, using the traits of living descendants and a model of how traits
 evolve on a family tree. This is called **ancestral state estimation**.
 
