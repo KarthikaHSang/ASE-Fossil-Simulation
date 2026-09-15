@@ -1,4 +1,4 @@
-# Does a biased fossil record fool ancestral state estimation?
+# Does a biased fossil record distort ancestral state estimation?
 
 A simulation study testing whether **state-dependent fossil preservation bias**
 distorts the accuracy of **ancestral state estimation (ASE)** for a binary trait.
